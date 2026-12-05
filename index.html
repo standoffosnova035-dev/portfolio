@@ -158,6 +158,13 @@ label,.checkline label{font-size:14px}
 @media(max-width:380px){.btn{padding:12px 14px}.wrap{width:calc(100% - 28px)}}
 .hero-content{display:block}.hero-text{max-width:760px}
 </style>
+<script>
+/* всегда открывать сайт с самого верха */
+if('scrollRestoration' in history){history.scrollRestoration='manual';}
+(function(){var top=function(){window.scrollTo({top:0,left:0,behavior:'instant'});};
+if(location.hash){history.replaceState(null,'',location.pathname+location.search);}
+top();window.addEventListener('DOMContentLoaded',top);window.addEventListener('load',function(){top();setTimeout(top,60);});window.addEventListener('pageshow',top);})();
+</script>
 </head>
 <body>
 <header class="topbar">
